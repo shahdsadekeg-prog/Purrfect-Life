@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Magic of Cats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="paw-canvas"></canvas>
+
+    <nav>
+        <div class="nav-cont">
+            <img src="Firefly.png" alt="Purrfect Life Logo" class="navimg">
+            <h1><span class="highlight2">Purr</span>fect Life</h1>
+        </div>
+
+        <div class="links">
+            <a href="index.html" class="active">Home</a>
+            <a href="care.html">Cat Care</a>
+            <a href="breeds.html">Breeds</a>
+            <a href="adopt.html">Adopt</a>
+            <a href="#D1">Health & Nutrition</a>
+        </div>
+
+        <div class="nav-actions">
+            <div class="search">
+                <input type="text" placeholder="Search breeds, tips..." id="input">
+            </div>
+            <button class="cart-toggle" id="cart-toggle" aria-label="Open Cart">
+                <span class="css-cart"></span>
+                <span id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <div class="text-side">
+            <h1>
+                <span class="css-paw lg"></span>
+                Why Cats Are Human's Best Friends
+                <span class="css-paw lg"></span>
+            </h1>
+
+            <p class="bio-box">Cats bring a quiet, soothing magic into our daily lives. Beyond their independent charm, their gentle purring acts as a natural stress reliever, helping lower anxiety and promote deep emotional comfort.</p>
+
+            <p class="bio-box">They teach us patience, boundaries, and unconditional love. Whether curled up beside you on a rainy evening or offering playful companionship, cats make a house feel truly like a home.</p>
+
+            <a href="adopt.html" class="btn" id="W">Make it happen!</a>
+        </div>
+
+        <div class="img-side">
+            <img src="download__18_-removebg-preview.png" alt="Cat Image" class="cat-img">
+        </div>
+    </div>
+
+    <h1 class="title">Best Brands</h1>
+
+    <section id="D1" class="footer-frames">
+        <div class="frame-item">
+            <img src="Gemini_Generated_mage_81be9c81be9c81be-removebg-preview.png" alt="Felix" class="card-logo">
+            <h3 class="card-title">Felix As Good As It Looks</h3>
+            <p class="card-desc">Delicious wet cat food with tender meaty chunks in succulent jelly.</p>
+            <span class="card-price">Price: $25</span>
+            <button class="card-btn">Buy Now <span class="css-cart"></span></button>
+        </div>
+
+        <div class="frame-item">
+            <img src="Gemini_Generatd_Image_81be9c81be9c81be-removebg-preview.png" alt="Whiskas" class="card-logo">
+            <h3 class="card-title">Whiskas Adult Poultry</h3>
+            <p class="card-desc">Complete balanced nutrition packed with vital nutrients and protein.</p>
+            <span class="card-price">Price: $20</span>
+            <button class="card-btn">Buy Now <span class="css-cart"></span></button>
+        </div>
+
+        <div class="frame-item">
+            <img src="Gemini_Generated_Image_81be9c81be9c1be-removebg-preview.png" alt="Hill's" class="card-logo">
+            <h3 class="card-title">Hill's Science Diet</h3>
+            <p class="card-desc">Veterinarian recommended formula for healthy digestion & immunity.</p>
+            <span class="card-price">Price: $45</span>
+            <button class="card-btn">Buy Now <span class="css-cart"></span></button>
+        </div>
+
+        <div class="frame-item">
+            <img src="Gemini_Generated_Image_81be9c81be9c81be-removebg-preview.png" alt="Royal Canin" class="card-logo">
+            <h3 class="card-title">Royal Canin Regular</h3>
+            <p class="card-desc">Tailored nutrition designed to meet specific health & breed needs.</p>
+            <span class="card-price">Price: $50</span>
+            <button class="card-btn">Buy Now <span class="css-cart"></span></button>
+        </div>
+
+        <div class="frame-item">
+            <img src="Gemini_Generated_Image_81be981be9c81be-removebg-preview.png" alt="Pro Plan" class="card-logo">
+            <h3 class="card-title">Pro Plan LiveClear</h3>
+            <p class="card-desc">Advanced nutrition scientifically formulated to support optimal health and reduce allergens.</p>
+            <span class="card-price">Price: $48</span>
+            <button class="card-btn">Buy Now <span class="css-cart"></span></button>
+        </div>
+    </section>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2><span class="css-paw"></span> Your Purrfect Cart</h2>
+            <button class="close-cart" id="close-cart">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart-msg">Your cart is empty right now.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Checkout <span class="css-paw"></span></button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

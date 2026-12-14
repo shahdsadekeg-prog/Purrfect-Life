@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Care - Purrfect Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="paw-canvas"></canvas>
+
+    <nav>
+        <div class="nav-cont">
+            <img src="Firefly.png" alt="Purrfect Life Logo" class="navimg">
+            <h1><span class="highlight2">Purr</span>fect Life</h1>
+        </div>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="care.html" class="active">Cat Care</a>
+            <a href="breeds.html">Breeds</a>
+            <a href="adopt.html">Adopt</a>
+            <a href="index.html#D1">Health & Nutrition</a>
+        </div>
+
+        <div class="nav-actions">
+            <div class="search">
+                <input type="text" placeholder="Search care tips..." id="input">
+            </div>
+            <button class="cart-toggle" id="cart-toggle" aria-label="Open Cart">
+                <span class="css-cart"></span>
+                <span id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="subpage-wrapper">
+        <div class="subpage-header">
+            <h1><span class="css-paw lg"></span> Essential Cat Care Guide</h1>
+            <p>Simple daily habits to keep your feline companion healthy, active, and purring.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="info-card">
+                <span class="badge">Daily Routine</span>
+                <h3>Fresh Water & Hydration</h3>
+                <p>Keep clean water available at all times. Many cats prefer running water fountains or wide bowls that do not touch their sensitive whiskers.</p>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">Grooming</span>
+                <h3>Brushing & Coat Care</h3>
+                <p>Regular brushing removes loose fur, prevents hairballs, and strengthens your bond—especially for long-haired breeds.</p>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">Hygiene</span>
+                <h3>Litter Box Comfort</h3>
+                <p>Scoop daily and place the litter box in a quiet, accessible spot away from food and water bowls.</p>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">Enrichment</span>
+                <h3>Interactive Play & Scratching</h3>
+                <p>Dedicate 15–20 minutes daily to wand or feather toys, and provide sturdy scratching posts to protect your furniture.</p>
+            </article>
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2><span class="css-paw"></span> Your Purrfect Cart</h2>
+            <button class="close-cart" id="close-cart">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart-msg">Your cart is empty right now.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Checkout <span class="css-paw"></span></button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

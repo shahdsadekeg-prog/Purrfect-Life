@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Breeds - Purrfect Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="paw-canvas"></canvas>
+
+    <nav>
+        <div class="nav-cont">
+            <img src="Firefly.png" alt="Purrfect Life Logo" class="navimg">
+            <h1><span class="highlight2">Purr</span>fect Life</h1>
+        </div>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="care.html">Cat Care</a>
+            <a href="breeds.html" class="active">Breeds</a>
+            <a href="adopt.html">Adopt</a>
+            <a href="index.html#D1">Health & Nutrition</a>
+        </div>
+
+        <div class="nav-actions">
+            <div class="search">
+                <input type="text" placeholder="Search breeds..." id="input">
+            </div>
+            <button class="cart-toggle" id="cart-toggle" aria-label="Open Cart">
+                <span class="css-cart"></span>
+                <span id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="subpage-wrapper">
+        <div class="subpage-header">
+            <h1><span class="css-cat"></span> Popular Cat Breeds</h1>
+            <p>Discover personalities, temperaments, and traits across beloved cat breeds.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="info-card">
+                <span class="badge">Gentle Giant</span>
+                <h3>Maine Coon</h3>
+                <p>Friendly, intelligent, and sociable with a plush coat and tufted ears. Often nicknamed the "gentle giant" of cats.</p>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">Affectionate</span>
+                <h3>Ragdoll</h3>
+                <p>Known for going limp when held, Ragdolls are calm, sweet-natured indoor companions that love relaxing near their humans.</p>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">Playful & Vocal</span>
+                <h3>Siamese</h3>
+                <p>Sleek, lively, and expressive, Siamese cats form deep attachments and love chatting with their owners.</p>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">Calm & Loyal</span>
+                <h3>British Shorthair</h3>
+                <p>Plush round cheeks, easygoing energy, and a steady, affectionate presence that adapts well to quiet homes.</p>
+            </article>
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2><span class="css-paw"></span> Your Purrfect Cart</h2>
+            <button class="close-cart" id="close-cart">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart-msg">Your cart is empty right now.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Checkout <span class="css-paw"></span></button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>

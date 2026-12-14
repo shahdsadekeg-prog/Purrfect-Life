@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a Cat - Purrfect Life</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="paw-canvas"></canvas>
+
+    <nav>
+        <div class="nav-cont">
+            <img src="Firefly.png" alt="Purrfect Life Logo" class="navimg">
+            <h1><span class="highlight2">Purr</span>fect Life</h1>
+        </div>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="care.html">Cat Care</a>
+            <a href="breeds.html">Breeds</a>
+            <a href="adopt.html" class="active">Adopt</a>
+            <a href="index.html#D1">Health & Nutrition</a>
+        </div>
+
+        <div class="nav-actions">
+            <div class="search">
+                <input type="text" placeholder="Search adoptable cats..." id="input">
+            </div>
+            <button class="cart-toggle" id="cart-toggle" aria-label="Open Cart">
+                <span class="css-cart"></span>
+                <span id="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="subpage-wrapper">
+        <div class="subpage-header">
+            <h1><span class="css-home"></span> Adopt Your New Best Friend</h1>
+            <p>Give a loving cat a second chance and bring warmth into your home.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="info-card">
+                <span class="badge">6 Months • Playful</span>
+                <h3>Mochi</h3>
+                <p>Energetic ginger-and-cream kitten who loves chasing toys, sunbeams, and afternoon naps.</p>
+                <button class="adopt-btn" onclick="alert('Adoption request sent for Mochi!')">Request Adoption</button>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">2 Years • Calm</span>
+                <h3>Luna</h3>
+                <p>Sweet, quiet tabby who enjoys gentle chin scratches and cozy evenings on the couch.</p>
+                <button class="adopt-btn" onclick="alert('Adoption request sent for Luna!')">Request Adoption</button>
+            </article>
+
+            <article class="info-card">
+                <span class="badge">1 Year • Curious</span>
+                <h3>Oliver</h3>
+                <p>Smart and friendly young cat that gets along well with attentive households and window perches.</p>
+                <button class="adopt-btn" onclick="alert('Adoption request sent for Oliver!')">Request Adoption</button>
+            </article>
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2><span class="css-paw"></span> Your Purrfect Cart</h2>
+            <button class="close-cart" id="close-cart">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart-msg">Your cart is empty right now.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">Checkout <span class="css-paw"></span></button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
